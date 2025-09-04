@@ -1,0 +1,176 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Quicksand:wght@500;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-size: 2.4rem;
+  font-family: "Quicksand", sans-serif;
+  color: #f5f5f5;
+  background: linear-gradient(to right, #1f4037, #99f2c8);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app {
+  width: 100%;
+  height: 100vh;
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+}
+
+h1  {
+  text-align: center;
+  background-color: #98062dca;
+  font-family: "Bebas Neue", sans-serif; 
+  text-transform: uppercase;
+  font-weight: 400;
+  letter-spacing: 4px;
+  padding: 2.4rem 0;
+  color: #fff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.add-form {
+  background-color: #154e7c;
+  padding: 3rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+h3 {
+  margin-right: 1.6rem;
+  font-size: 2.6rem;
+  color: #fff;
+}
+
+button,
+select,
+input {
+  background-color: #84c5c3;
+  color: #1f1f1f;
+  font-family: inherit;
+  border: none;
+  border-radius: 30px;
+  padding: 1.2rem 3.2rem;
+  font-weight: 700;
+  font-size: 1.8rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+button:hover,
+select:hover,
+input:hover {
+  background-color: #a8e0dd;
+  transform: translateY(-2px);
+}
+
+.add-form button {
+  text-transform: uppercase;
+  background-color: #18608a;
+  color: white;
+}
+
+.add-form button:hover {
+  background-color: #1a8bd9;
+}
+
+.list {
+  background-color: rgba(7, 98, 95, 0.9);
+  color: #fff;
+  padding: 4rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  gap: 3.2rem;
+  align-items: center;
+  border-radius: 12px;
+  margin: 2rem;
+  box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.3);
+}
+
+.actions button,
+.list select {
+  text-transform: uppercase;
+  padding: 0.8rem 2.4rem;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 0 0.8rem;
+  border-radius: 20px;
+}
+
+.list ul {
+  list-style: none;
+  width: 90%;
+  max-height: 40vh;
+  overflow-y: auto;
+  padding-right: 10px;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.2rem;
+  background-color: #174158;
+  color: #ffffff;
+  padding: 1.6rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease;
+}
+
+.list li:hover {
+  transform: translateY(-3px);
+}
+
+input[type="checkbox"] {
+  height: 2rem;
+  width: 2rem;
+  accent-color: #e5771f;
+  cursor: pointer;
+}
+
+.list li button {
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  padding: 0.8rem;
+  color: #98062d;
+  transition: color 0.2s;
+}
+
+.list li button:hover {
+  color: #c60000;
+}
+
+.stats {
+  background-color: #04345c;
+  text-align: center;
+  font-weight: 700;
+  padding: 3.2rem 0;
+  color: #fff;
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+  border-top: 2px solid rgba(255, 255, 255, 0.2);
+}
